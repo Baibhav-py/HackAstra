@@ -58,4 +58,13 @@ Key site settings (navigation links, registration, survey, and contact info) liv
 
 ## Deployment
 
-The easiest way to deploy is via the [Vercel Platform](https://vercel.com/new). See the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is deployed with **Cloudflare Pages**.
+
+Build settings:
+
+- **Framework preset:** Next.js
+- **Build command:** `npm run build`
+- **Build output directory:** `.next`
+- **Node version:** 20+
+
+Connect the GitHub repository (`Baibhav-py/HackAstra`) to Cloudflare Pages and Cloudflare will build and deploy on every push to `main`. See the [Cloudflare Pages docs](https://developers.cloudflare.com/pages/) for more details.
